@@ -1,0 +1,20 @@
+name: IceResourcePack
+version: '${project.version}'
+main: pluginsfix.iceresourcepack.IceResourcePack
+api-version: '1.21'
+author: pluginsfix
+folia-supported: true
+commands:
+  iceresourcepack:
+    description: Manage IceResourcePack settings and whitelist
+    aliases:
+      - irp
+      - rp
+    permission: iceresourcepack.admin
+permissions:
+  iceresourcepack.admin:
+    description: Full access to IceResourcePack commands
+    default: op
+  iceresourcepack.bypass:
+    description: Bypass resource pack requirement when permission bypass is enabled
+    default: false

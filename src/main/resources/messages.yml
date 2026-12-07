@@ -1,0 +1,100 @@
+pack-prompt:
+  - "&#FFFF00▶ &fДля игры на сервере требуется &#FFFF00ресурс-пак&f!"
+  - "&fНажмите &#FFFF00Принять&f, чтобы скачать и продолжить игру."
+
+kick-declined:
+  - "&#FB8808▶ &fВы &#FB8808отклонили &fустановку ресурс-пака!"
+  - "&fВключите загрузку ресурс-паков в настройках сервера."
+
+kick-failed:
+  - "&#FB8808▶ &fНе удалось &#FB8808загрузить &fресурс-пак!"
+  - "&fПроверьте подключение к интернету и попробуйте снова."
+
+kick-timeout:
+  - "&#FB8808▶ &fВремя ожидания &#FB8808установки ресурс-пака &fистекло!"
+  - "&fПожалуйста, перезайдите на сервер и примите ресурс-пак."
+
+pack-loaded:
+  - "[actionbar] &#FFFF00◆ &fРесурс-пак успешно &#FFFF00установлен&f!"
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+no-permission:
+  - "[message] &#FB8808▶ &fНедостаточно &#FB8808прав на использование &fданной команды!"
+  - "[sound] BLOCK_ANVIL_LAND"
+
+player-not-found:
+  - "[message] &#FB8808▶ &fИгрок &#FB8808{target} &fне найден на сервере!"
+  - "[sound] BLOCK_ANVIL_LAND"
+
+pack-unavailable:
+  - "[message] &#FB8808▶ &fРесурс-пак &#FB8808не загружен&f! Проверьте файл &#FFFF00{file}&f."
+  - "[sound] BLOCK_ANVIL_LAND"
+
+reloaded:
+  - "[message] &#FFFF00◆ &fКонфигурация и ресурс-пак &#FFFF00перезагружены&f!"
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+whitelist-added:
+  - "[message] &#FFFF00◆ &fИгрок &#FFFF00{target} &fдобавлен в вайтлист ресурс-пака."
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+whitelist-already-exists:
+  - "[message] &#FB8808▶ &fИгрок &#FB8808{target} &fуже находится в вайтлисте!"
+  - "[sound] BLOCK_ANVIL_LAND"
+
+whitelist-removed:
+  - "[message] &#FFFF00◆ &fИгрок &#FFFF00{target} &fудалён из вайтлиста ресурс-пака."
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+whitelist-not-found:
+  - "[message] &#FB8808▶ &fИгрок &#FB8808{target} &fне найден в вайтлисте!"
+  - "[sound] BLOCK_ANVIL_LAND"
+
+whitelist-invalid-name:
+  - "[message] &#FB8808▶ &fНекорректный ник игрока: &#FB8808{target}&f."
+  - "[sound] BLOCK_ANVIL_LAND"
+
+whitelist-header:
+  - "[message] "
+  - "[message] &#FFFF00▶ &fВайтлист ресурс-пака (&#FFFF00{count}&f):"
+
+whitelist-entry:
+  - "[message]   &#FFFF00◆ &f{target}"
+
+whitelist-empty:
+  - "[message]   &#FB8808◆ &fСписок пуст."
+
+whitelist-footer:
+  - "[message] "
+
+pack-sent:
+  - "[message] &#FFFF00◆ &fРесурс-пак отправлен игроку &#FFFF00{target}&f."
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+pack-sent-all:
+  - "[message] &#FFFF00◆ &fРесурс-пак отправлен всем игрокам (&#FFFF00{count}&f)."
+  - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+status-report:
+  - "[message] "
+  - "[message] &#FFFF00▶ &fСостояние &#FFFF00IceResourcePack&f:"
+  - "[message]   &#FFFF00◆ &fФайл: &#FFFF00{file}"
+  - "[message]   &#FFFF00◆ &fСтатус: &#FFFF00{status}"
+  - "[message]   &#FFFF00◆ &fSHA-1: &#FFFF00{hash}"
+  - "[message]   &#FFFF00◆ &fURL: &#FFFF00{url}"
+  - "[message]   &#FFFF00◆ &fВайтлист: &#FFFF00{count} &fигроков"
+  - "[message] "
+
+status-ready: "&fАктивен ({size} КБ)"
+status-missing: "&#FB8808Файл не найден"
+
+help:
+  - "[message] "
+  - "[message] &#FFFF00▶ &fКоманды &#FFFF00IceResourcePack&f:"
+  - "[message]   &#FFFF00◆ &f/irp status &8— &fстатус ресурс-пака и сервера"
+  - "[message]   &#FFFF00◆ &f/irp reload &8— &fперезагрузить конфиг и .zip файл"
+  - "[message]   &#FFFF00◆ &f/irp send <игрок|all> &8— &fотправить ресурс-пак"
+  - "[message]   &#FFFF00◆ &f/irp whitelist list &8— &fпоказать вайтлист"
+  - "[message]   &#FFFF00◆ &f/irp whitelist add <ник> &8— &fдобавить ник в вайтлист"
+  - "[message]   &#FFFF00◆ &f/irp whitelist remove <ник> &8— &fудалить ник из вайтлиста"
+  - "[message] "

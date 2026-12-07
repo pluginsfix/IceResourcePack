@@ -1,0 +1,22 @@
+config-version: 1
+
+pack:
+  file-name: pack.zip
+  join-delay-ticks: 10
+  timeout-seconds: 30
+  kick-on-decline: true
+  kick-on-fail: true
+  kick-on-timeout: true
+
+http-server:
+  enabled: true
+  bind-host: 0.0.0.0
+  port: 8085
+  public-host: 127.0.0.1
+  public-url-override: ""
+
+whitelist:
+  send-pack-to-whitelisted: false
+  check-bypass-permission: false
+  players:
+    - Notch
